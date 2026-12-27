@@ -1,0 +1,32 @@
+﻿@import "tailwindcss";
+@plugin "daisyui";
+
+:root {
+  --brand: #1a6b3a;
+  --brand-dark: #14532d;
+  --brand-light: #e8f5ee;
+  --accent: #f59e0b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-bangla), Arial, Helvetica, sans-serif;
+  background: #fafaf7;
+  color: #1f2937;
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker 35s linear infinite;
+}
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
