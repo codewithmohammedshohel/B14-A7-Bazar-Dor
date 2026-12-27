@@ -3,7 +3,7 @@
 A simple web app to check daily prices of essential goods in Bangladesh. You can browse products by category, see which prices went up or down, and view market-wise price details.
 
 ## Live Link
-- Live Site: https://b14-a7-bazar-dor.vercel.app (update after deploy)
+- Live Site: https://b14-a7-bazar-dor-pi.vercel.app/
 - GitHub Repo: https://github.com/codewithmohammedshohel/B14-A7-Bazar-Dor
 
 ## Features
@@ -73,3 +73,4 @@ Then open `http://localhost:3000`.
 - Product detail page is protected, so you need to sign in first.
 - For Google/GitHub login, you must set the OAuth credentials in environment variables.
 - The project uses a local SQLite database for auth data during development.
+
